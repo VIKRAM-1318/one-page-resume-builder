@@ -1,0 +1,16 @@
+# Fictional resume notes - invented for this sample, not a real candidate.
+name: Maya Chen
+role: Customer Support Associate
+contact: maya.chen@example.com | +1 555 010 2233 | Austin, TX
+summary: Support associate with retail and helpdesk experience who answers chat and email tickets calmly, writes clear replies, and follows up until the customer confirms the problem is solved.
+summary: Comfortable with evening and weekend shifts, and with handing over open tickets in writing so the next person can pick them up without asking the customer to repeat anything.
+skill: Live chat support, email support, Zendesk, order tracking
+skill: Refunds and returns, typing 55 wpm, Spanish
+experience: Answered 40 to 60 chat and email tickets a day at a fictional online store, keeping first replies under 2 hours.
+experience: Wrote 12 short help-centre replies for common delivery and refund questions so the team could answer faster.
+experience: Helped train new support hires by shadowing their first chats and sharing notes after each shift.
+experience: Checked 25 returned parcels a week against refund records and flagged mismatches to the warehouse team the same day.
+project: Built a personal tracker spreadsheet that logged ticket topics each week and highlighted the 3 most repeated questions.
+project: Volunteered at a fictional library help desk on Saturdays, helping visitors reset passwords and print forms.
+education: Associate degree in Business Administration, fictional community college, 2024
+this line has no label and should be skipped
